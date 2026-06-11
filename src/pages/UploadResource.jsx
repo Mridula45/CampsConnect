@@ -10,30 +10,52 @@ function UploadResource() {
   const [title, setTitle] = useState("");
   const [subject, setSubject] = useState("");
   const [description, setDescription] = useState("");
+  const [file, setFile] = useState(null);
+  
 
   const handleSubmit = async (e) => {
 
     e.preventDefault();
 
+    if (
+      !title ||
+      !subject ||
+      !description ||
+      !file
+    ) {
+      alert("Please fill all fields and select a PDF");
+      return;
+    }
+
     try {
+
+      const formData = new FormData();
+
+      formData.append("title", title);
+      formData.append("subject", subject);
+      formData.append("description", description);
+      formData.append("file", file);
 
       await axios.post(
         "http://localhost:5000/api/resources",
+        formData,
         {
-          title,
-          subject,
-          description,
+          headers: {
+            "Content-Type":
+              "multipart/form-data",
+          },
         }
       );
 
-      alert("Resource Uploaded!");
+      alert("Resource Uploaded Successfully!");
 
       navigate("/resources");
 
     } catch (error) {
 
-      alert("Upload Failed");
+      console.log(error);
 
+      alert("Upload Failed");
     }
   };
 
@@ -74,6 +96,20 @@ function UploadResource() {
               setDescription(e.target.value)
             }
           />
+
+          <input
+            type="file"
+            accept=".pdf"
+            onChange={(e) =>
+              setFile(e.target.files[0])
+            }
+          />
+
+          {file && (
+            <p>
+              📄 {file.name}
+            </p>
+          )}
 
           <button type="submit">
             Upload Resource
