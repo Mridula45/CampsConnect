@@ -1,0 +1,120 @@
+.create-event-page {
+  min-height: 100vh;
+  background: #f8f7f4;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  padding: 30px;
+}
+
+.create-event-card {
+  width: 100%;
+  max-width: 600px;
+
+  background: white;
+
+  padding: 40px;
+
+  border-radius: 24px;
+
+  box-shadow: 0 15px 35px rgba(0,0,0,0.08);
+}
+
+.event-card {
+  display: flex;
+  flex-direction: column;
+
+  justify-content: space-between;
+
+  min-height: 380px;
+}
+
+.event-card h2 {
+  min-height: 70px;
+}
+
+.create-event-card h1 {
+  color: #1f2940;
+  font-size: 2.5rem;
+
+  margin-bottom: 20px;
+}
+
+.create-event-card p {
+  color: #666;
+  margin-bottom: 20px;
+}
+
+.create-event-form {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.create-event-form input {
+  padding: 15px;
+
+  border: 1px solid #ddd;
+
+  border-radius: 12px;
+
+  font-size: 1rem;
+}
+
+.create-event-form input:focus {
+  outline: none;
+
+  border-color: #d4a437;
+}
+
+.create-event-btn {
+  background: #1f2940;
+  color: white;
+
+  border: none;
+
+  padding: 15px;
+
+  border-radius: 12px;
+
+  font-size: 1rem;
+  font-weight: 600;
+
+  cursor: pointer;
+}
+
+.create-event-btn:hover {
+  opacity: 0.9;
+}
+textarea {
+  width: 100%;
+
+  min-height: 120px;
+
+  padding: 15px;
+
+  border: 1px solid #ddd;
+
+  border-radius: 12px;
+
+  resize: none;
+
+  font-size: 1rem;
+}
+
+.image-preview {
+  width: 100%;
+
+  max-height: 250px;
+
+  object-fit: cover;
+
+  border-radius: 12px;
+
+  margin-top: 10px;
+}
+.event-card button {
+  margin-top: auto;
+}
