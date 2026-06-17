@@ -9,6 +9,7 @@ import Dashboard from "./pages/Dashboard";
 import Events from "./pages/Events";
 import Resources from "./pages/Resources";
 import CreateEvent from "./pages/CreateEvent";
+import TrustCenter from "./pages/TrustCenter";
 
 function App() {
   return (
@@ -67,6 +68,10 @@ function App() {
     </ProtectedRoute>
   }
 />
+        <Route
+          path="/trust-center"
+          element={<TrustCenter />}
+        />
 
       </Routes>
 
