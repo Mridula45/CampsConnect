@@ -1,0 +1,139 @@
+.trust-page {
+  min-height: 100vh;
+
+  padding: 50px;
+
+  background: #f8f7f4;
+
+  text-align: center;
+}
+
+.password-checker {
+  max-width: 600px;
+
+  margin: 40px auto;
+
+  background: white;
+
+  padding: 30px;
+
+  border-radius: 20px;
+
+  box-shadow:
+    0 10px 25px
+    rgba(0,0,0,0.08);
+}
+
+.password-checker input {
+  width: 100%;
+
+  padding: 14px;
+
+  margin-bottom: 15px;
+
+  border: 1px solid #ddd;
+
+  border-radius: 10px;
+
+  font-size: 1rem;
+}
+
+.checks {
+  margin-top: 20px;
+
+  text-align: left;
+}
+
+.checks p {
+  margin: 10px 0;
+}
+.trust-page h1 {
+  color: #1f2940;
+}
+
+.tips-section,
+.tools-section {
+  margin-top: 60px;
+}
+
+.tips-grid {
+  display: grid;
+
+  grid-template-columns:
+    repeat(
+      auto-fit,
+      minmax(250px, 1fr)
+    );
+
+  gap: 25px;
+
+  margin-top: 20px;
+}
+
+.tip-card {
+  background: white;
+
+  padding: 25px;
+
+  border-radius: 18px;
+
+  box-shadow:
+    0 10px 25px
+    rgba(0,0,0,0.08);
+
+  transition: 0.3s;
+}
+
+.tip-card:hover {
+  transform:
+    translateY(-5px);
+}
+.tips-section,
+.tools-section {
+  margin-top: 60px;
+}
+
+.tips-section h2,
+.tools-section h2 {
+  color: #1f2940;
+
+  text-align: center;
+
+  margin-bottom: 25px;
+
+  font-size: 2rem;
+}
+
+.tips-grid {
+  display: grid;
+
+  grid-template-columns:
+    repeat(auto-fit, minmax(250px, 1fr));
+
+  gap: 25px;
+}
+
+.tip-card {
+  background: white;
+
+  padding: 25px;
+
+  border-radius: 18px;
+
+  box-shadow:
+    0 10px 25px rgba(0,0,0,0.08);
+
+  color: #1f2940;
+}
+
+.tip-card h3 {
+  color: #1f2940;
+
+  margin-bottom: 12px;
+}
+
+.tip-card p {
+  color: #555;
+
+  line-height: 1.6;
+}
